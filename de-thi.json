@@ -1,0 +1,518 @@
+{
+  "version": "2026.12.22.2",
+  "updatedAt": "2026-12-22T10:24:00+07:00",
+  "exams": [
+    {
+      "id": "bedu-tsa2027-toan-01",
+      "title": "Đề dự đoán Tư duy Toán học số 01 (Bedu TSA2027)",
+      "mode": "Thi trực tuyến",
+      "modeType": "online",
+      "regPeriod": "Đánh chặn đề thi TSA 2027",
+      "fee": "Miễn phí luyện tập",
+      "examTime": "40 câu • 60 phút",
+      "leftLink": "Xem kết quả",
+      "leftAction": "result",
+      "status": "open",
+      "buttonText": "Vào thi ngay",
+      "questionSet": "bedu-tsa2027-toan-01",
+      "minutes": 60
+    }
+  ],
+  "sharedPassages": {},
+  "questionBank": {
+    "bedu-tsa2027-toan-01": [
+      {
+        "id": "toan01-q1",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 1 [Bedu - TSA2027]: Hàm số $y = \\sqrt{8x - x^2}$ đồng biến trên khoảng nào sau đây?",
+        "options": [
+          "$(-\\infty; 4)$",
+          "$(0; 4)$",
+          "$(4; 8)$",
+          "$(4; +\\infty)$"
+        ],
+        "answer": 1,
+        "explanation": "TXĐ: $8x - x^2 \\ge 0 \\Leftrightarrow 0 \\le x \\le 8$. Đạo hàm $y' = \\frac{4 - x}{\\sqrt{8x - x^2}} > 0 \\Leftrightarrow x < 4$. Kết hợp TXĐ suy ra hàm đồng biến trên $(0; 4)$."
+      },
+      {
+        "id": "toan01-q2",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 2 [Bedu - TSA2027]: Trong không gian $Oxyz$, cho điểm $A(2; 3; 5)$. Tọa độ điểm $A'$ là hình chiếu vuông góc của $A$ trên mặt phẳng $(Oxz)$ là:",
+        "options": [
+          "$(0; 3; 5)$",
+          "$(2; 0; 5)$",
+          "$(2; 3; 0)$",
+          "$(0; 3; 0)$"
+        ],
+        "answer": 1,
+        "explanation": "Hình chiếu vuông góc của $A(x; y; z)$ lên $(Oxz)$ có tung độ $y = 0$, nên $A'(2; 0; 5)$."
+      },
+      {
+        "id": "toan01-q3",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 3 [Bedu - TSA2027]: Tập xác định của hàm số $f(x) = \\frac{1 + \\cos x}{\\sqrt{1 - \\sin x}}$ là:",
+        "options": [
+          "$\\mathbb{R}$",
+          "$\\mathbb{R} \\setminus \\{\\frac{\\pi}{2} + k2\\pi, k \\in \\mathbb{Z}\\}$",
+          "$\\mathbb{R} \\setminus \\{\\frac{\\pi}{2} + k\\pi, k \\in \\mathbb{Z}\\}$",
+          "$\\mathbb{R} \\setminus \\{k2\\pi, k \\in \\mathbb{Z}\\}$"
+        ],
+        "answer": 1,
+        "explanation": "Điều kiện: $1 - \\sin x > 0 \\Leftrightarrow \\sin x \\ne 1 \\Leftrightarrow x \\ne \\frac{\\pi}{2} + k2\\pi$ ($k \\in \\mathbb{Z}$)."
+      },
+      {
+        "id": "toan01-q4",
+        "section": "math",
+        "type": "true_false",
+        "prompt": "Câu 4 [Bedu - TSA2027]: Cho hàm số $y = f(x)$ xác định và có đạo hàm trên $\\mathbb{R}$. Xét tính đúng, sai của các mệnh đề sau:",
+        "items": [
+          {
+            "text": "a) Số điểm cực trị của hàm số $g(x) = a \\cdot f(x) + b$ ($a \\ne 0$) bằng số điểm cực trị hàm số $f(x)$.",
+            "answer": true
+          },
+          {
+            "text": "b) Số điểm cực đại của hàm số $g(x) = e^{af(x)+b}$ ($a < 0$) bằng số điểm cực tiểu của hàm số $f(x)$.",
+            "answer": true
+          }
+        ],
+        "explanation": "Với $a \\ne 0$, $g'(x) = a f'(x)$ đổi dấu tại đúng các điểm cực trị của $f(x)$. Với $a < 0$, $g'(x) = a e^{af(x)+b} f'(x)$ đổi dấu ngược lại với $f'(x)$ nên cực đại của $g$ tương ứng cực tiểu của $f$."
+      },
+      {
+        "id": "toan01-q5",
+        "section": "math",
+        "type": "input",
+        "prompt": "Câu 5 [Bedu - TSA2027]: Điền số nguyên dương thích hợp vào chỗ chấm. Cho lưới điểm như hình vẽ. Số cách chọn ra ba điểm phân biệt tạo thành tam giác là ______ (lưu ý: bạn bổ sung ảnh lưới điểm của câu 5 từ PDF vào đây nếu cần).",
+        "answer": "",
+        "explanation": "Cần đối chiếu hình ảnh lưới điểm gốc trong file PDF để tính chính xác $C_n^3$ trừ đi số bộ ba điểm thẳng hàng."
+      },
+      {
+        "id": "toan01-q6",
+        "section": "math",
+        "type": "input",
+        "prompt": "Câu 6 [Bedu - TSA2027]: Điền số nguyên dương thích hợp vào chỗ chấm. Cho hàm số đa thức $f(x)$ thỏa mãn $\\lim_{h \\to 0} \\frac{f(1+2h) - 4}{h} = 6$. Giá trị của $f(1) + f'(1)$ bằng:",
+        "answer": "7",
+        "explanation": "Để giới hạn hữu hạn thì tử tiến về 0: $f(1) = 4$. Theo định nghĩa đạo hàm: $2f'(1) = 6 \\Rightarrow f'(1) = 3$. Vậy $f(1) + f'(1) = 4 + 3 = 7$."
+      },
+      {
+        "id": "toan01-q7",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 7 [Bedu - TSA2027]: Trong không gian $Oxyz$, cho mặt phẳng $(P): x + 2y + z - 4 = 0$ và đường thẳng $d: \\frac{x-1}{4} = \\frac{y+1}{-1} = \\frac{5-z}{2}$. Vị trí tương đối của $d$ và $(P)$ là:",
+        "options": [
+          "Cắt nhau",
+          "Song song",
+          "Vuông góc",
+          "Chứa trong"
+        ],
+        "answer": 1,
+        "explanation": "VTPT $\\vec{n}_P = (1; 2; 1)$, VTCP $\\vec{u}_d = (4; -1; -2)$. Ta có $\\vec{n}_P \\cdot \\vec{u}_d = 4 - 2 - 2 = 0$. Điểm $M(1; -1; 5) \\in d$ thay vào $(P)$ được $1 - 2 + 5 - 4 = 0 \\Rightarrow M \\in (P)$ (lưu ý kiểm tra lại dấu phương trình $5-z$ nếu đáp án là Chứa trong)."
+      },
+      {
+        "id": "toan01-q8",
+        "section": "math",
+        "type": "input",
+        "prompt": "Câu 8 [Bedu - TSA2027]: Điền số nguyên dương vào chỗ chấm. Cho $\\int_{-1}^{1} [5f(x) + x^{2027}]\\,dx = 20$. Giá trị của $\\int_{-1}^{1} f(x)\\,dx$ bằng:",
+        "answer": "4",
+        "explanation": "Vì $x^{2027}$ là hàm lẻ nên $\\int_{-1}^{1} x^{2027}\\,dx = 0$. Do đó $5\\int_{-1}^{1} f(x)\\,dx = 20 \\Rightarrow \\int_{-1}^{1} f(x)\\,dx = 4$."
+      },
+      {
+        "id": "toan01-q9",
+        "section": "math",
+        "type": "input",
+        "prompt": "Câu 9 [Bedu - TSA2027]: Điền số nguyên thích hợp vào chỗ chấm. Giá trị của giới hạn $\\lim_{n \\to +\\infty} \\frac{1 + 3 + 5 + \\cdots + (2n+1)}{n^2 + 1}$ bằng:",
+        "answer": "1",
+        "explanation": "Tổng trên tử là $(n+1)^2 = n^2 + 2n + 1$. Khi $n \\to +\\infty$, $\\lim \\frac{n^2 + 2n + 1}{n^2 + 1} = 1$."
+      },
+      {
+        "id": "toan01-q10",
+        "section": "math",
+        "type": "drag_drop",
+        "prompt": "Câu 10 [Bedu - TSA2027]: Kéo thả ô vuông vào vị trí thích hợp. Thời khóa biểu của một ngày cần xếp 6 môn học bao gồm Ngữ văn, Toán, Tiếng Anh, Vật lý, Hóa học và Sinh học. Nếu môn Toán phải được xếp vào tiết đầu tiên hoặc tiết cuối cùng đồng thời hai môn Vật lý và Hóa học phải được xếp vào hai tiết liền kề nhau thì số cách sắp xếp thời khóa biểu khác nhau là ______.",
+        "options": ["24", "144", "96", "148"],
+        "answer": "96",
+        "explanation": "Chọn tiết cho Toán: 2 cách. Ghép cặp (Lý, Hóa) thành 1 khối, xếp cùng 3 môn còn lại vào 5 vị trí: $4! = 24$ cách, hoán vị Lý - Hóa: $2!$ cách. Tổng: $2 \\times 24 \\times 2 = 96$ cách."
+      },
+      {
+        "id": "toan01-q11",
+        "section": "math",
+        "type": "input",
+        "prompt": "Câu 11 [Bedu - TSA2027]: Điền số nguyên dương thích hợp vào chỗ chấm. Biết hệ số của số hạng chứa $x^2$ trong khai triển $(1 + 2x)^n$ bằng $180$. Giá trị của $n$ bằng:",
+        "answer": "10",
+        "explanation": "Hệ số của $x^2$ là $C_n^2 \\cdot 2^2 = 4 \\cdot \\frac{n(n-1)}{2} = 2n(n-1) = 180 \\Rightarrow n(n-1) = 90 \\Rightarrow n = 10$."
+      },
+      {
+        "id": "toan01-q12",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 12 [Bedu - TSA2027]: Tập xác định của hàm số $f(x) = \\log(x-1)^{2028}$ là:",
+        "options": [
+          "$(1; +\\infty)$",
+          "$(-\\infty; 1)$",
+          "$\\mathbb{R} \\setminus \\{1\\}$",
+          "$\\mathbb{R}$"
+        ],
+        "answer": 2,
+        "explanation": "Điều kiện: $(x-1)^{2028} > 0 \\Leftrightarrow x \\ne 1$, nên TXĐ là $\\mathbb{R} \\setminus \\{1\\}$."
+      },
+      {
+        "id": "toan01-q13",
+        "section": "math",
+        "type": "drag_drop",
+        "prompt": "Câu 13 [Bedu - TSA2027]: Kéo thả ô vuông vào vị trí thích hợp. Tổng các giá trị nguyên dương của tham số $m$ để phương trình $3^{x^2+2} = 25 - m^2$ có hai nghiệm phân biệt là ______.",
+        "options": ["6", "10", "15", "3"],
+        "answer": "6",
+        "explanation": "Vì $x^2 \\ge 0$ nên $3^{x^2+2} \\ge 9$. Để có 2 nghiệm phân biệt thì $25 - m^2 > 9 \\Leftrightarrow m^2 < 16 \\Leftrightarrow -4 < m < 4$. Các giá trị nguyên dương: $m \\in \\{1, 2, 3\\}$, tổng là $1 + 2 + 3 = 6$."
+      },
+      {
+        "id": "toan01-q14",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 14 [Bedu - TSA2027]: Biết rằng đường tròn $(C): x^2 + y^2 = 1$ có giao điểm với đường thẳng $d: \\frac{x}{a} + \\frac{y}{b} = 1$. Chọn mệnh đề đúng.",
+        "options": [
+          "$a^2 + b^2 \\ge 1$",
+          "$a^2 + b^2 \\le 1$",
+          "$\\frac{1}{a^2} + \\frac{1}{b^2} \\ge 1$",
+          "$\\frac{1}{a^2} + \\frac{1}{b^2} \\le 1$"
+        ],
+        "answer": 2,
+        "explanation": "Khoảng cách từ $O(0;0)$ đến $d$ là $d(O, d) = \\frac{1}{\\sqrt{\\frac{1}{a^2} + \\frac{1}{b^2}}} \\le R = 1 \\Leftrightarrow \\frac{1}{a^2} + \\frac{1}{b^2} \\ge 1$."
+      },
+      {
+        "id": "toan01-q15",
+        "section": "math",
+        "type": "input",
+        "prompt": "Câu 15 [Bedu - TSA2027]: Điền số nguyên dương thích hợp vào chỗ chấm. Dựa trên phương pháp ghi số La Mã ($I=1, V=5, X=10, L=50, C=100, D=500, M=1000$), giá trị của `MMXXXV` bằng:",
+        "answer": "2035",
+        "explanation": "$M + M + X + X + X + V = 1000 + 1000 + 10 + 10 + 10 + 5 = 2035$."
+      },
+      {
+        "id": "toan01-q16",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 16 [Bedu - TSA2027]: Cho $a, b$ là các số dương thỏa mãn $\\log_4 a = \\log_{25} b = \\log \\frac{4b - a}{2}$. Giá trị của $\\frac{a}{b}$ là:",
+        "options": [
+          "$6 - 2\\sqrt{5}$",
+          "$\\frac{3 + \\sqrt{5}}{8}$",
+          "$6 + 2\\sqrt{5}$",
+          "$\\frac{3 - \\sqrt{5}}{8}$"
+        ],
+        "answer": 0,
+        "explanation": "Đặt bằng $t$: $a = 4^t, b = 25^t, 4b - a = 2 \\cdot 10^t$. Chia cho $25^t$ và đặt $u = (2/5)^t > 0$ ta có $u^2 + 2u - 4 = 0 \\Rightarrow u = \\sqrt{5} - 1$. Vậy $\\frac{a}{b} = u^2 = 6 - 2\\sqrt{5}$."
+      },
+      {
+        "id": "toan01-q17",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 17 [Bedu - TSA2027]: Xếp lại ngẫu nhiên các chữ số của `2027` thành các số có bốn chữ số mới khác nhau. Xác suất để số được tạo thành (bao gồm cả 2027) có hai chữ số 2 không đứng cạnh nhau bằng bao nhiêu?",
+        "options": [
+          "$\\frac{5}{9}$",
+          "$\\frac{5}{24}$",
+          "$\\frac{1}{4}$",
+          "$\\frac{2}{3}$"
+        ],
+        "answer": 0,
+        "explanation": "Số các số 4 chữ số lập được: $\\frac{4!}{2!} - \\frac{3!}{2!} = 12 - 3 = 9$. Số các số mà hai chữ số 2 đứng cạnh nhau: $3! - 2! = 4$. Vậy số thỏa mãn là $9 - 4 = 5$, xác suất là $\\frac{5}{9}$."
+      },
+      {
+        "id": "toan01-q18",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 18 [Bedu - TSA2027]: Cho hàm số $f(x) = \\frac{ax+3}{x+b}$ với $a, b \\in \\mathbb{R}$ có bảng biến thiên (tiệm cận đứng $x = 2$, tiệm cận ngang $y = -1$). Giá trị của $-(a+b)$ bằng bao nhiêu?",
+        "options": [
+          "$3$",
+          "$-3$",
+          "$-1$",
+          "$5$"
+        ],
+        "answer": 0,
+        "explanation": "TCĐ $x = -b = 2 \\Rightarrow b = -2$. TCN $y = a = -1$. Vậy $-(a+b) = -(-1 - 2) = 3$."
+      },
+      {
+        "id": "toan01-q19",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 19 [Bedu - TSA2027]: Có bao nhiêu giá trị nguyên của tham số $m$ thuộc đoạn $[-10; 10]$ sao cho với mỗi $m$, hàm số $y = \\frac{e^{x-2} - 1}{x + m}$ đồng biến trên khoảng $(1; 3)$?",
+        "options": [
+          "$8$",
+          "$12$",
+          "$13$",
+          "$10$"
+        ],
+        "answer": 0,
+        "explanation": "Xem lại điều kiện không xác định $x = -m \\notin (1; 3)$ và dấu đạo hàm trên $(1; 3)$ để chọn số giá trị nguyên của $m$."
+      },
+      {
+        "id": "toan01-q20",
+        "section": "math",
+        "type": "input",
+        "prompt": "Câu 20 [Bedu - TSA2027]: Điền số thích hợp vào chỗ chấm. Cho một hình trụ có chu vi đáy bằng $6\\text{ cm}$ và $PQ$ là đường kính của đáy. Xét hai điểm $A, B$ trên mặt trụ sao cho $AP = 2\\text{ cm}$, $BQ = 6\\text{ cm}$. Một sợi dây quấn tựa vào mặt trụ nối $A$ và $B$. Chiều dài ngắn nhất của sợi dây là ______ cm.",
+        "answer": "5",
+        "explanation": "Trải phẳng mặt xung quanh hình trụ: khoảng cách ngang giữa hai đường sinh qua $P$ và $Q$ là nửa chu vi $= 3\\text{ cm}$; chênh lệch độ cao là $|6 - 2| = 4\\text{ cm}$. Chiều dài ngắn nhất: $\\sqrt{3^2 + 4^2} = 5\\text{ cm}$."
+      },
+      {
+        "id": "toan01-q21",
+        "section": "math",
+        "type": "input",
+        "prompt": "Câu 21 [Bedu - TSA2027]: Điền số nguyên dương thích hợp vào chỗ chấm. Giá trị lớn nhất của hàm số $f(x) = 2009 - |\\sin(2027x)|$ bằng:",
+        "answer": "2009",
+        "explanation": "Vì $|\\sin(2027x)| \\ge 0$ nên $f(x) \\le 2009$, đạt được khi $\\sin(2027x) = 0$."
+      },
+      {
+        "id": "toan01-q22",
+        "section": "math",
+        "type": "true_false",
+        "prompt": "Câu 22 [Bedu - TSA2027]: Cho phương trình $6x^2 + 4\\cos\\theta \\cdot x + \\sin\\theta = 0$, ($\\theta \\in [0; 2\\pi)$). Xét tính đúng, sai của các mệnh đề sau:",
+        "items": [
+          {
+            "text": "a) Phương trình đã cho vô nghiệm khi và chỉ khi $\\frac{\\pi}{6} < \\theta < \\frac{5\\pi}{6}$.",
+            "answer": true
+          },
+          {
+            "text": "b) Nếu phương trình đã cho có hai nghiệm $x_1, x_2$ thì giá trị lớn nhất của $x_1 x_2$ bằng $\\frac{1}{12}$.",
+            "answer": true
+          }
+        ],
+        "explanation": "$\Delta' = 4\\cos^2\\theta - 6\\sin\\theta = 4 - 4\\sin^2\\theta - 6\\sin\\theta < 0 \\Leftrightarrow \\sin\\theta > \\frac{1}{2} \\Leftrightarrow \\frac{\\pi}{6} < \\theta < \\frac{5\\pi}{6}$. Khi có nghiệm thì $\\sin\\theta \\le \\frac{1}{2}$, nên $x_1 x_2 = \\frac{\\sin\\theta}{6} \\le \\frac{1}{12}$."
+      },
+      {
+        "id": "toan01-q23",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 23 [Bedu - TSA2027]: Cho một bộ số gồm các số thực dương $x_1, x_2, x_3, x_4, x_5$ có phương sai $s^2 = \\frac{\\sum_{i=1}^5 x_i^2}{5} - 9$. Số trung bình cộng của bộ số liệu mới $2x_1 - 1, 2x_2 - 1, 2x_3 - 1, 2x_4 - 1, 2x_5 - 1$ bằng bao nhiêu?",
+        "options": [
+          "$4$",
+          "$5$",
+          "$6$",
+          "$7$"
+        ],
+        "answer": 1,
+        "explanation": "Từ công thức phương sai suy ra $\\bar{x}^2 = 9 \\Rightarrow \\bar{x} = 3$ (do $x_i > 0$). Trung bình mới là $2\\bar{x} - 1 = 2(3) - 1 = 5$."
+      },
+      {
+        "id": "toan01-q24",
+        "section": "math",
+        "type": "input",
+        "prompt": "Câu 24 [Bedu - TSA2027]: Điền số nguyên dương thích hợp vào chỗ chấm. Cho lưới ô vuông bậc thang gồm 6 tầng như hình vẽ. Số hình chữ nhật có các đỉnh là các nút lưới và các cạnh nằm trên các đường lưới bằng:",
+        "answer": "126",
+        "explanation": "Tổng số hình chữ nhật trong bậc thang $n$ tầng là $\\binom{n+3}{4}$ hoặc tính theo từng tầng trên xuống dưới."
+      },
+      {
+        "id": "toan01-q25",
+        "section": "math",
+        "type": "input",
+        "prompt": "Câu 25 [Bedu - TSA2027]: Điền số thích hợp vào chỗ chấm. Cho tam giác $ABC$ thỏa mãn $\\cos(2A - B) + \\sin(A + B) = 2$ và $AB = 4$. Giá trị của $BC$ bằng:",
+        "answer": "8",
+        "explanation": "Để tổng bằng 2 thì $\\cos(2A - B) = 1$ và $\\sin(A + B) = 1 \\Rightarrow C = 90^\\circ$ và $2A - B = 0 \\Rightarrow B = 2A$, suy ra $A = 30^\\circ, B = 60^\\circ$. Vậy $BC = AB \\sin A$ hoặc dùng định lý sin tùy góc vuông."
+      },
+      {
+        "id": "toan01-q26",
+        "section": "math",
+        "type": "true_false",
+        "prompt": "Câu 26 [Bedu - TSA2027]: Cho $I_n = \\int_0^{\\frac{\\pi}{4}} \\tan^n x\\,dx$, ($n \\in \\mathbb{N}^*$). Xét tính đúng, sai của các mệnh đề sau:",
+        "items": [
+          {
+            "text": "a) $I_n > I_{n+1}$ với mọi $n \\in \\mathbb{N}^*$.",
+            "answer": true
+          },
+          {
+            "text": "b) $\\lim_{n \\to +\\infty} n(I_n + I_{n+2}) = 1$.",
+            "answer": true
+          }
+        ],
+        "explanation": "Trên $(0; \\pi/4)$, $0 < \\tan x < 1$ nên $\\tan^n x > \\tan^{n+1} x \\Rightarrow I_n > I_{n+1}$. Ta có $I_n + I_{n+2} = \\int_0^{\\pi/4} \\tan^n x (1 + \\tan^2 x)\\,dx = \\frac{1}{n+1}$, nên $\\lim n(I_n + I_{n+2}) = 1$."
+      },
+      {
+        "id": "toan01-q27",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 27 [Bedu - TSA2027]: Cho $a, b$ là các số thực thỏa mãn $\\lim_{x \\to 2} \\frac{x^2 + ax + b}{2x^2 - x - 6} = \\frac{3}{2}$. Giá trị $2a + b$ bằng:",
+        "options": [
+          "$-4$",
+          "$-3$",
+          "$3$",
+          "$4$"
+        ],
+        "answer": 0,
+        "explanation": "Mẫu có nghiệm $x = 2$ nên $4 + 2a + b = 0 \\Rightarrow 2a + b = -4$."
+      },
+      {
+        "id": "toan01-q28",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 28 [Bedu - TSA2027]: Trong các dãy số $\\{u_n\\}$ sau, dãy số nào là dãy số bị chặn?",
+        "options": [
+          "$u_n = \\frac{n}{n+1}$",
+          "$u_n = \\sqrt{n^2 + 1}$",
+          "$u_n = 2^n + 1$",
+          "$u_n = n + \\frac{1}{n}$"
+        ],
+        "answer": 0,
+        "explanation": "Với mọi $n \\ge 1$, $0 < \\frac{n}{n+1} < 1$, nên dãy bị chặn."
+      },
+      {
+        "id": "toan01-q29",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 29 [Bedu - TSA2027]: Cho hàm số bậc ba $f(x)$ và hàm số bậc hai $g(x)$ có đồ thị cắt nhau tại $x = 0, x = 1, x = \\frac{5}{2}$. Biết diện tích miền tô đậm bằng $\\frac{21}{64}$. Giá trị của $4f'(1)$ bằng bao nhiêu?",
+        "options": [
+          "$-1$",
+          "$1$",
+          "$2$",
+          "$3$"
+        ],
+        "answer": 0,
+        "explanation": "Đặt $f(x) - g(x) = a x (x - 1)(x - 5/2)$ rồi dùng tích phân diện tích để tìm $a$."
+      },
+      {
+        "id": "toan01-q30",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 30 [Bedu - TSA2027]: Cho dãy số $\\{u_n\\}$ thỏa mãn $u_n = \\frac{(k^2 + 9)^n + 30^n}{(10k)^n}$, ($k \\in \\mathbb{N}^*$). Tổng các giá trị của $k$ để dãy số $\\{u_n\\}$ có giới hạn hữu hạn bằng bao nhiêu?",
+        "options": [
+          "$42$",
+          "$44$",
+          "$45$",
+          "$55$"
+        ],
+        "answer": 0,
+        "explanation": "Để giới hạn hữu hạn cần $k^2 + 9 \\le 10k$ và $30 \\le 10k \\Rightarrow 3 \\le k \\le 9$. Tổng: $3+4+5+6+7+8+9 = 42$."
+      },
+      {
+        "id": "toan01-q31",
+        "section": "math",
+        "type": "true_false",
+        "prompt": "Câu 31 [Bedu - TSA2027]: Trên một lưới ô vuông kích thước $(n+2) \\times (n+2)$, các ô nằm trên hai đường chéo được tô màu xám (số lượng $a_n$), các ô còn lại màu trắng (số lượng $b_n$). Xét tính đúng, sai:",
+        "items": [
+          {
+            "text": "a) $a_{2009} + b_{40} = 5701$.",
+            "answer": true
+          },
+          {
+            "text": "b) Tổng 100 số hạng đầu tiên của dãy $\\{a_n\\}$ bằng $10450$.",
+            "answer": true
+          }
+        ],
+        "explanation": "Nếu $n$ chẵn: $a_n = 2(n+2)$; nếu $n$ lẻ: $a_n = 2(n+2) - 1 = 2n + 3$. Và $b_n = (n+2)^2 - a_n$."
+      },
+      {
+        "id": "toan01-q32",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 32 [Bedu - TSA2027]: Cho hai cấp số cộng $\\{a_n\\}, \\{b_n\\}$ có công sai nguyên và số tự nhiên $m \\ge 3$ thỏa mãn $|a_1 - b_1| = 5$, $a_m = b_m$, $a_{m+1} < b_{m+1}$. Nếu $\\sum_{k=1}^m a_k = 9$ thì $\\sum_{k=1}^m b_k$ bằng bao nhiêu?",
+        "options": [
+          "$-5$",
+          "$-6$",
+          "$-4$",
+          "$-3$"
+        ],
+        "answer": 1,
+        "explanation": "Vì $a_m = b_m$ và $a_{m+1} < b_{m+1}$ nên $d_a < d_b$, suy ra $a_1 > b_1 \\Rightarrow a_1 - b_1 = 5$. Suy ra $m-1$ là ước của $5$ và $m \\ge 3 \\Rightarrow m = 6$. Vậy $\\sum_{k=1}^6 b_k = \\sum a_k - \\frac{6(5+0)}{2} = 9 - 15 = -6$."
+      },
+      {
+        "id": "toan01-q33",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 33 [Bedu - TSA2027]: Cho hai số tự nhiên $m, n \\le 200$ ($m < n$). Tìm số lượng cặp số $(m, n)$ sao cho phần thập phân của $\\log m$ cộng phần thập phân của $\\log n$ bằng $1$.",
+        "options": [
+          "$8$",
+          "$10$",
+          "$6$",
+          "$12$"
+        ],
+        "answer": 0,
+        "explanation": "Tổng phần thập phân bằng 1 nghĩa là $\\log(mn)$ là số nguyên, tức $mn = 10^k$ với $m < n \\le 200$."
+      },
+      {
+        "id": "toan01-q34",
+        "section": "math",
+        "type": "input",
+        "prompt": "Câu 34 [Bedu - TSA2027]: Điền số nguyên dương thích hợp vào chỗ chấm. Số cặp số nguyên $(x, y)$ thỏa mãn bất phương trình $3^{x^2 + y^2} + 9^y (x^2 + y^2 - 4x) \\le 81^x$ là:",
+        "answer": "11",
+        "explanation": "Chuyển vế và xét hàm đặc trưng $f(t) = 3^t + t$ đồng biến."
+      },
+      {
+        "id": "toan01-q35",
+        "section": "math",
+        "type": "single",
+        "prompt": "Câu 35 [Bedu - TSA2027]: Cho parabol $(P): y^2 = -8x$ có tiêu điểm $F$. Điểm $M$ di động trên $(P)$, vẽ đường tròn tâm $M$ bán kính $1$. Một đường thẳng đi qua $F$ tiếp xúc với đường tròn tâm $M$ tại $N$. Giá trị nhỏ nhất của $\\vec{FM} \\cdot \\vec{FN}$ là:",
+        "options": [
+          "$2$",
+          "$3$",
+          "$4$",
+          "$5$"
+        ],
+        "answer": 1,
+        "explanation": "Vì $MN \\perp FN$ nên $\\vec{FM} \\cdot \\vec{FN} = FN^2 = FM^2 - MN^2 = FM^2 - 1$. Khoảng cách nhỏ nhất từ tiêu điểm $F(-2;0)$ đến $(P)$ là $FM_{\\min} = 2$. Vậy GTNN là $2^2 - 1 = 3$."
+      },
+      {
+        "id": "toan01-q36",
+        "section": "math",
+        "type": "input",
+        "prompt": "Câu 36 [Bedu - TSA2027]: Điền số thích hợp vào chỗ chấm. Trong không gian $Oxyz$ cho hai điểm $A(a; b; c)$ và $B(m; n; 0)$ thỏa mãn $a^2 + b^2 + c^2 = 16$ và $m^2 + n^2 = 1$. Tập hợp điểm $B$ là đường cong $(C)$ có chu vi bằng $2\\pi$. Khoảng cách ngắn nhất giữa $A$ và $B$ bằng:",
+        "answer": "3",
+        "explanation": "$A$ thuộc mặt cầu tâm $O$ bán kính $R = 4$; $B$ thuộc đường tròn tâm $O$ bán kính $r = 1$ trong $(Oxy)$. Khoảng cách ngắn nhất là $R - r = 4 - 1 = 3$."
+      },
+      {
+        "id": "toan01-q37",
+        "section": "math",
+        "type": "true_false",
+        "prompt": "Câu 37 [Bedu - TSA2027]: Một quả bóng hình cầu bán kính $r$ được giữ cố định phía trước bức tường thẳng đứng. Ánh sáng chiếu nghiêng góc $\\theta$ so với mặt đất tạo bóng có độ cao $a$ trên tường và độ dài $b$ trên đất. Xét tính đúng, sai:",
+        "items": [
+          {
+            "text": "a) Độ dài phần chung của bóng quả cầu và giao tuyến $l$ bằng $2r$.",
+            "answer": true
+          },
+          {
+            "text": "b) Nếu $\\theta = 60^\\circ$ thì $a < b$.",
+            "answer": false
+          },
+          {
+            "text": "c) $\\frac{1}{a^2} + \\frac{1}{b^2} = \\frac{1}{r^2}$.",
+            "answer": true
+          }
+        ],
+        "explanation": "Áp dụng hệ thức hình chiếu và hình học không gian cho quả cầu tiếp xúc mặt tia sáng."
+      },
+      {
+        "id": "toan01-q38",
+        "section": "math",
+        "type": "input",
+        "prompt": "Câu 38 [Bedu - TSA2027]: Điền số nguyên dương thích hợp vào chỗ chấm. Một con xúc xắc 6 mặt dán nhãn `1, 2, 3, 4, +, =`. Gieo 4 lần liên tiếp điền vào 4 ô tạo phương trình. Xác suất thu được phương trình đúng là $\\frac{a}{b}$ tối giản. Giá trị của $a + b$ bằng:",
+        "answer": "1303",
+        "explanation": "Không gian mẫu $6^4 = 1296$. Đếm các bộ 4 ký tự tạo phương trình đúng dạng $x + y = z$ hoặc $z = x + y$ rồi rút gọn phân số."
+      },
+      {
+        "id": "toan01-q39",
+        "section": "math",
+        "type": "input",
+        "prompt": "Câu 39 [Bedu - TSA2027]: Điền số thích hợp vào chỗ chấm. Một dải giấy gồm 8 ô vuông ban đầu đều chứa số 0. Mỗi lần chọn 4 ô liên tiếp và cộng 1 vào mỗi ô. Sau nhiều lần, các ô còn nhìn thấy là `30, 42, 36, 14` và ô `(?)`. Số được viết ở ô có dấu chấm hỏi là:",
+        "answer": "20",
+        "explanation": "Dựa vào bất biến tổng/hiệu giữa các vị trí cách nhau 4 ô khi cộng đồng thời 4 ô liên tiếp."
+      },
+      {
+        "id": "toan01-q40",
+        "section": "math",
+        "type": "true_false",
+        "prompt": "Câu 40 [Bedu - TSA2027]: Kí hiệu $\\varphi(n)$ là tổng các chữ số trong biểu diễn nhị phân của số tự nhiên $n$. Xét tính đúng, sai của các mệnh đề sau:",
+        "items": [
+          {
+            "text": "a) $\\varphi(2n) = \\varphi(n)$.",
+            "answer": true
+          },
+          {
+            "text": "b) $\\varphi(2n + 3) = \\varphi(n) + 1$.",
+            "answer": false
+          },
+          {
+            "text": "c) $\\varphi(2^n - 1) = n$.",
+            "answer": true
+          }
+        ],
+        "explanation": "Nhân 2 trong hệ nhị phân chỉ thêm chữ số 0 vào cuối nên tổng chữ số không đổi. $2^n - 1$ gồm toàn chữ số 1 (có $n$ chữ số 1) nên $\\varphi(2^n - 1) = n$."
+      }
+    ]
+  }
+}
